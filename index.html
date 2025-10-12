@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PRI0RI</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=VT323&family=Share+Tech+Mono&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body style="margin:0; overflow:hidden; background:black;">
+    <!-- Fixed Header -->
+    <header id="top-header"><h1>PRI0RI</h1></header>
+
+    <!-- ZONE A: Manual Input -->
+    <section id="zone-a" class="zone">
+      <header><h2>MANUAL INPUT</h2></header>
+      <div id="input-panel"></div>
+    </section>
+
+    <!-- ZONE B: Visualizer -->
+    <section id="zone-b" class="zone">
+      <header><h2>VISUALIZER</h2></header>
+      <!-- 🟢 Move the canvas HERE instead of outside -->
+      <canvas id="c"></canvas>
+      <div id="visualization-grid"></div>
+    </section>
+
+    <!-- ZONE C: AI Helper -->
+    <section id="zone-c" class="zone">
+      <header><h2>AI HELPER</h2></header>
+      <div id="ai-output"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="zone-d" class="zone footer">
+      <span id="status-line">
+        BUILT BY JOSHUA GUNN & LALITH URITI | Chapel Hill, NC | HackNC 2025
+      </span>
+    </footer>
+
+    <div id="crt-overlay"></div>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
